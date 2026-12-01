@@ -1,0 +1,22 @@
+name: Sugerir melhoria
+description: Proposta de funcionalidade ou de mudança.
+title: "[Melhoria] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema ou necessidade
+      description: O que fica difícil hoje e para quem.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposta
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impacto em outros repositórios
+      description: APIs, contratos ou integrações afetados, ou "nenhum".
